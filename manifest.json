@@ -1,0 +1,76 @@
+{
+  "schema_version": 2,
+  "id": "duck-hunt",
+  "name": "Duck Hunt",
+  "description": "Classic arcade duck-shooting mini-game inside Grove with 4 escalating waves and score tracking.",
+  "version": "1.0.0",
+  "sdk_version": "^1.0.0",
+  "author": {
+    "name": "Stan",
+    "url": "https://github.com/Stan-btw"
+  },
+  "repository": "https://github.com/Stan-btw/grove-ext-duck-hunt",
+  "category": "games",
+  "icon": {
+    "lucide": "Gamepad2",
+    "sfSymbol": "gamecontroller",
+    "emoji": "🦆"
+  },
+  "runtime": "host-esm",
+  "entry": "dist/entry.js",
+  "keywords": [
+    "duck",
+    "hunt",
+    "shoot",
+    "game",
+    "arcade",
+    "duckhunt"
+  ],
+  "capabilities": [
+    "spawn_windows",
+    "dashboard_tab"
+  ],
+  "dashboard": {
+    "section": "games",
+    "label": "Duck Hunt",
+    "order": 20,
+    "embedded": true,
+    "popoutWindowId": "duck-hunt"
+  },
+  "launcher": {
+    "commands": [
+      {
+        "id": "open-duck-hunt",
+        "title": "Duck Hunt",
+        "subtitle": "Shoot ducks before they escape across 4 arcade waves",
+        "keywords": [
+          "duck",
+          "hunt",
+          "shoot",
+          "game",
+          "arcade",
+          "duckhunt"
+        ],
+        "icon": {
+          "emoji": "🦆"
+        },
+        "action": {
+          "type": "open_window",
+          "windowId": "duck-hunt"
+        }
+      }
+    ]
+  },
+  "windows": [
+    {
+      "id": "duck-hunt",
+      "label": "Duck Hunt",
+      "width": 760,
+      "height": 560,
+      "singleInstance": true
+    }
+  ],
+  "backend": {
+    "type": "none"
+  }
+}
